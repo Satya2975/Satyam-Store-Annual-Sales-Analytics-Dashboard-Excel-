@@ -1,0 +1,354 @@
+# 📊 Satyam Store Annual Sales Analytics Dashboard (Excel)
+
+## Project Overview
+
+The Satyam Store Annual Sales Analytics Dashboard is an interactive Excel dashboard developed to analyze sales performance, customer behavior, order fulfillment status, and sales channel effectiveness for the year 2022.
+
+The dashboard consolidates sales data from multiple channels and provides management with a comprehensive view of business performance. By using Pivot Tables, Pivot Charts, Slicers, and Data Visualization techniques, the dashboard transforms raw transactional data into meaningful business insights.
+
+The main objective of this project was to help management monitor annual sales performance, understand customer demographics, identify top-performing regions and sales channels, and make data-driven decisions to improve profitability.
+
+---
+
+# Business Problem
+
+Satyam Store sells products through multiple online marketplaces such as Amazon, Flipkart, Myntra, Ajio, Meesho, and Nalli.
+
+Management faced several challenges:
+
+* Sales data was scattered across multiple channels.
+* It was difficult to track monthly sales trends.
+* Customer demographics were not clearly understood.
+* Management lacked visibility into top-performing states.
+* Order status performance was not monitored efficiently.
+* There was no centralized reporting system for decision-making.
+
+The objective was to build a dashboard that would provide a single source of truth for monitoring sales and customer performance.
+
+---
+
+# Project Objectives
+
+The primary objectives of this project were:
+
+* Analyze annual sales performance.
+* Monitor monthly sales trends.
+* Track order fulfillment status.
+* Identify top-performing states.
+* Understand customer purchasing behavior.
+* Compare sales across different sales channels.
+* Enable interactive reporting using slicers and filters.
+
+---
+
+# Tools & Techniques Used
+
+### Microsoft Excel
+
+Excel was used as the primary platform for dashboard development.
+
+### Pivot Tables
+
+Used to summarize large datasets and generate dynamic reports.
+
+### Pivot Charts
+
+Used to visualize sales trends and performance metrics.
+
+### Slicers
+
+Created interactive filtering capabilities for users.
+
+### Data Cleaning
+
+Performed data validation, formatting, and preprocessing.
+
+### Dashboard Design
+
+Developed an executive-style dashboard layout for easy interpretation.
+
+---
+
+# Dataset Overview
+
+The dataset contains transactional sales data including:
+
+### Customer Information
+
+* Gender
+* Age Group
+* State
+
+### Product Information
+
+* Category
+* Product Type
+
+### Order Information
+
+* Order ID
+* Order Date
+* Order Status
+* Sales Amount
+
+### Sales Channel Information
+
+* Amazon
+* Flipkart
+* Myntra
+* Ajio
+* Meesho
+* Nalli
+
+---
+
+# Dashboard Components
+
+---
+
+## 1. Order Status Analysis
+
+### Purpose
+
+This visual tracks the distribution of orders based on their current status.
+
+### Results
+
+| Order Status | Percentage |
+| ------------ | ---------- |
+| Delivered    | 92%        |
+| Returned     | 3%         |
+| Cancelled    | 3%         |
+| Refunded     | 2%         |
+
+### Business Insight
+
+The dashboard shows that 92% of all orders were successfully delivered, indicating strong operational performance.
+
+Only 8% of orders were either returned, cancelled, or refunded, suggesting a relatively low order failure rate.
+
+### Business Value
+
+This analysis helps management monitor customer satisfaction and fulfillment efficiency.
+
+---
+
+## 2. Monthly Orders vs Sales Trend
+
+### Purpose
+
+This visual compares monthly sales revenue against total order volume.
+
+### Key Findings
+
+* Sales increased steadily during the first quarter.
+* March recorded the highest sales performance.
+* Sales remained stable through mid-year.
+* Sales gradually declined toward the end of the year.
+
+### Business Insight
+
+The business experienced stronger customer demand during the first half of the year compared to later months.
+
+Seasonal buying patterns can be identified from this chart.
+
+### Business Value
+
+Management can use these insights to plan promotions, inventory levels, and marketing campaigns.
+
+---
+
+## 3. Sales by Gender
+
+### Results
+
+| Gender | Contribution |
+| ------ | ------------ |
+| Women  | 64%          |
+| Men    | 36%          |
+
+### Business Insight
+
+Women generated nearly two-thirds of total sales, making them the most valuable customer segment.
+
+### Business Value
+
+Marketing campaigns, product launches, and promotions should primarily focus on female customers.
+
+---
+
+## 4. Top 5 States by Revenue
+
+### Results
+
+| State         | Revenue |
+| ------------- | ------- |
+| Maharashtra   | 2.99M   |
+| Karnataka     | 2.65M   |
+| Uttar Pradesh | 2.10M   |
+| Telangana     | 1.71M   |
+| Tamil Nadu    | 1.68M   |
+
+### Business Insight
+
+Maharashtra generated the highest revenue among all states.
+
+Southern and western states contributed significantly to overall sales.
+
+### Business Value
+
+Management can focus marketing budgets and inventory planning on high-performing states.
+
+---
+
+## 5. Customer Demographics Analysis
+
+### Orders by Age and Gender
+
+This visual compares purchasing behavior across age groups and genders.
+
+### Results
+
+#### Women
+
+* Adults: 34.59%
+* Seniors: 13.70%
+* Teenagers: 21.13%
+
+#### Men
+
+* Adults: 15.47%
+* Seniors: 5.91%
+* Teenagers: 9.20%
+
+### Business Insight
+
+Adult women represent the largest customer segment and generate the highest number of orders.
+
+Teenage women also contribute significantly to overall sales.
+
+### Business Value
+
+These insights help management create targeted marketing campaigns for specific customer segments.
+
+---
+
+## 6. Sales by Channel
+
+### Results
+
+| Channel  | Contribution |
+| -------- | ------------ |
+| Amazon   | 35%          |
+| Myntra   | 23%          |
+| Flipkart | 22%          |
+| Ajio     | 6%           |
+| Meesho   | 5%           |
+| Nalli    | 5%           |
+| Others   | 4%           |
+
+### Business Insight
+
+Amazon is the leading sales channel, contributing more than one-third of total revenue.
+
+Myntra and Flipkart are also major contributors.
+
+### Business Value
+
+The company should prioritize inventory availability and marketing activities on these high-performing platforms.
+
+---
+
+# Interactive Features
+
+The dashboard includes interactive slicers that allow users to dynamically filter data.
+
+### Month Filter
+
+Allows users to analyze performance month-wise.
+
+### Category Filter
+
+Available categories include:
+
+* Blouse
+* Bottom
+* Ethnic Dress
+* Kurta
+* Saree
+* Set
+
+### Channel Filter
+
+Allows filtering by:
+
+* Amazon
+* Flipkart
+* Myntra
+* Ajio
+* Meesho
+* Nalli
+
+### Business Value
+
+Users can perform customized analysis without modifying the underlying dataset.
+
+---
+
+# Key Business Insights
+
+### Customer Insights
+
+* Women contribute 64% of total sales.
+* Adult customers generate the highest order volume.
+
+### Regional Insights
+
+* Maharashtra is the highest revenue-generating state.
+* Karnataka and Uttar Pradesh are strong secondary markets.
+
+### Sales Channel Insights
+
+* Amazon is the dominant sales channel.
+* Myntra and Flipkart together contribute nearly 45% of sales.
+
+### Operational Insights
+
+* Delivery success rate is 92%.
+* Returns and cancellations remain below 10%.
+
+---
+
+# Business Impact
+
+This dashboard enables management to:
+
+* Monitor annual sales performance.
+* Track customer behavior.
+* Identify profitable markets.
+* Evaluate sales channel performance.
+* Improve inventory planning.
+* Support strategic business decisions.
+
+The dashboard significantly reduces manual reporting efforts and provides a centralized reporting solution for stakeholders.
+
+---
+
+# Skills Demonstrated
+
+* Advanced Excel
+* Pivot Tables
+* Pivot Charts
+* Interactive Slicers
+* Data Cleaning
+* Dashboard Development
+* Business Analysis
+* KPI Reporting
+* Data Visualization
+* Storytelling with Data
+
+---
+
+# Conclusion
+
+The Satyam Store Annual Sales Analytics Dashboard demonstrates how Excel can be used to transform raw sales data into actionable business insights. The dashboard provides a complete view of sales performance, customer demographics, regional trends, and channel effectiveness, helping management make informed business decisions and improve overall performance.
